@@ -1,0 +1,17 @@
+META-INF/spring-configuration-metadata.json
+com/example/facebookchatbackend/dto/MessengerEvent.class
+com/example/facebookchatbackend/dto/MessengerPayload.class
+com/example/facebookchatbackend/FacebookChatBackendApplication.class
+com/example/facebookchatbackend/dto/MessengerEvent$Participant.class
+com/example/facebookchatbackend/config/MessengerConfig.class
+com/example/facebookchatbackend/dto/MessengerEvent$Messaging.class
+com/example/facebookchatbackend/dto/MessengerEvent$Entry.class
+com/example/facebookchatbackend/controller/FacebookMessageController.class
+com/example/facebookchatbackend/dto/MessengerEvent$MessagingMessage.class
+com/example/facebookchatbackend/dto/MessengerPayload$Message.class
+com/example/facebookchatbackend/service/FacebookMessageService.class
+com/example/facebookchatbackend/config/MessengerProperties.class
+com/example/facebookchatbackend/dto/MessengerPayload$Recipient.class
+com/example/facebookchatbackend/dto/ChatMessage.class
+com/example/facebookchatbackend/dto/MessageResponse.class
+com/example/facebookchatbackend/controller/WebhookController.class

@@ -1,0 +1,10 @@
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/FacebookChatBackendApplication.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/config/MessengerConfig.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/config/MessengerProperties.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/controller/FacebookMessageController.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/controller/WebhookController.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/dto/ChatMessage.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/dto/MessageResponse.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/dto/MessengerEvent.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/dto/MessengerPayload.java
+/home/abel/PROJECTS/Facebook/facebook-chat-backend/src/main/java/com/example/facebookchatbackend/service/FacebookMessageService.java

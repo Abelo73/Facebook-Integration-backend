@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "name": "messenger",
+      "type": "com.example.facebookchatbackend.config.MessengerProperties",
+      "sourceType": "com.example.facebookchatbackend.config.MessengerProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "messenger.app-secret",
+      "type": "java.lang.String",
+      "sourceType": "com.example.facebookchatbackend.config.MessengerProperties"
+    },
+    {
+      "name": "messenger.graph-api-version",
+      "type": "java.lang.String",
+      "sourceType": "com.example.facebookchatbackend.config.MessengerProperties"
+    },
+    {
+      "name": "messenger.graph-base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.example.facebookchatbackend.config.MessengerProperties"
+    },
+    {
+      "name": "messenger.page-access-token",
+      "type": "java.lang.String",
+      "sourceType": "com.example.facebookchatbackend.config.MessengerProperties"
+    },
+    {
+      "name": "messenger.page-id",
+      "type": "java.lang.String",
+      "sourceType": "com.example.facebookchatbackend.config.MessengerProperties"
+    },
+    {
+      "name": "messenger.verify-token",
+      "type": "java.lang.String",
+      "sourceType": "com.example.facebookchatbackend.config.MessengerProperties"
+    }
+  ],
+  "hints": []
+}

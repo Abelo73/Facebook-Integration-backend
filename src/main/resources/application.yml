@@ -1,0 +1,14 @@
+spring:
+  config:
+    import: "optional:dotenv:.env"
+
+server:
+  port: 8080
+
+messenger:
+  page-access-token: ${PAGE_ACCESS_TOKEN:${facebook.page-access-token:}}
+  verify-token: ${MESSENGER_VERIFY_TOKEN:${facebook.verify-token:}}
+  graph-base-url: ${GRAPH_BASE_URL:${facebook.graph-base-url:}}
+  graph-api-version: ${GRAPH_API_VERSION:${facebook.graph-api-version:v17.0}}
+  page-id: ${PAGE_ID:${facebook.page-id:}}
+  app-secret: ${FACEBOOK_APP_SECRET:${facebook.app-secret:}}
